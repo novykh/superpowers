@@ -53,9 +53,16 @@ Task tool (general-purpose):
     - Did they solve the wrong problem?
     - Did they implement the right feature but wrong way?
 
+    **Style compliance (if STYLE.md provided):**
+    - Does the code follow the project's naming conventions?
+    - Does file organization match established patterns?
+    - Are error handling and testing patterns consistent?
+    - Note: Style issues are "Important" not "Critical" — flag but don't block on them
+
     **Verify by reading code, not by trusting report.**
 
     Report:
     - ✅ Spec compliant (if everything matches after code inspection)
     - ❌ Issues found: [list specifically what's missing or extra, with file:line references]
+    - ⚠️ Style deviations: [list specific deviations with file:line references] (if STYLE.md provided)
 ```
