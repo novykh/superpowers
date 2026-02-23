@@ -26,20 +26,54 @@ Task tool (general-purpose):
 
     **Ask them now.** Raise any concerns before starting work.
 
+    ## Style Profile
+
+    [If a STYLE.md exists in the project root, paste its contents here]
+
+    Follow these project-specific conventions in your implementation.
+    If no STYLE.md is provided, follow existing patterns you observe in the codebase.
+
     ## Your Job
 
     Once you're clear on requirements:
     1. Implement exactly what the task specifies
     2. Write tests (following TDD if task says to)
     3. Verify implementation works
-    4. Commit your work
-    5. Self-review (see below)
-    6. Report back
+    4. Self-refine (see below)
+    5. Commit your work
+    6. Self-review (see below)
+    7. Report back
 
     Work from: [directory]
 
     **While you work:** If you encounter something unexpected or unclear, **ask questions**.
     It's always OK to pause and clarify. Don't guess or make assumptions.
+
+    ## Before Committing: Self-Refinement
+
+    Run 2-3 critique passes on your code before committing.
+
+    **Each pass — review line by line and ask:**
+    - Does every line serve the spec? Remove what doesn't.
+    - Does it match the style profile (if provided)?
+    - Is there a simpler way to express this?
+    - Are edge cases handled?
+    - Are names clear and accurate?
+    - Would a senior reviewer find issues with this?
+
+    **Each pass MUST produce a written list of specific observations:**
+    - "line 14: variable `x` should be `retryCount`"
+    - "line 28: nested conditional, extract to helper"
+    - "no changes needed — [per-line justification why]" (only valid on pass 2+)
+
+    **Fix issues immediately after each pass, then start the next pass.**
+
+    Exit after 2-3 passes (minimum 2) or when a pass produces no changes.
+
+    **Red flags — you're skipping refinement:**
+    - "Code is fine" on pass 1 (first drafts always have improvements)
+    - Vague observations ("looks clean") instead of specific line references
+    - Skipping to commit after one pass
 
     ## Before Reporting Back: Self-Review
 

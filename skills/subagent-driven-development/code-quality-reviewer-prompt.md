@@ -18,3 +18,5 @@ Task tool (superpowers:code-reviewer):
 ```
 
 **Code reviewer returns:** Strengths, Issues (Critical/Important/Minor), Assessment
+
+**Additional check:** If a STYLE.md exists in the project root, verify the implementation follows project-specific conventions. Style deviations are "Important" severity.
